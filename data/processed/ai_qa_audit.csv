@@ -1,0 +1,14 @@
+claim_id,status,claim_text,reported_value,nearest_gt_value,diff,source_section,source_field,ai_row_context,matched_gt_row
+1,PASS (Exact),Total clean users across the experiment equaled 104650.,104650,104650,0,clean_users_total,clean_users_total,Overall,clean_users_total
+2,PASS (Exact),The SRM clean users analyzed count was 75269.,75269,75269,0,srm_clean_users_analyzed,srm_clean_users_analyzed,SRM-Clean Cohort (Desktop + Android),srm_clean_users_analyzed
+3,PASS (Exact),Bonferroni alpha was set to 0.025.,0.025,0.025,0,bonferroni_alpha,bonferroni_alpha,Configuration,bonferroni_alpha
+4,PASS (Exact),CUPED variance reduction for gross revenue was 1.46 percent.,1.46,1.46,0,cuped_variance_reduction_pct,gross_revenue,Metrics,cuped_variance_reduction_pct.gross_revenue
+5,PASS (Exact),Overall SRM chi2 statistic was 170.284.,170.284,170.284,0,srm_checks,chi2_stat,Overall (All Devices),scope=Overall (All Devices)
+6,PASS (Exact),Pre-experiment sessions covariate A mean was 3.08.,3.08,3.08,0,aa_balance,A_mean,pre_exp_sessions_30d,covariate=pre_exp_sessions_30d
+7,PASS (Exact),B_smart_ai checkout conversion rate absolute difference was 1.35 percentage points.,1.35,1.35,0,primary_results_cuped,abs_diff,B_smart_ai vs A_control - Checkout Conversion Rate,comparison=B_smart_ai vs A_control | metric=Checkout Conversion Rate
+8,PASS (Exact),Desktop Web segment treat conversion percentage for B_smart_ai was 6.23 percent.,6.23,6.23,0,segment_bh_results,treat_conv_pct,Desktop_Web - B_smart_ai vs A_control,comparison=B_smart_ai vs A_control | segment=Desktop_Web
+9,PASS (Exact),B_smart_ai week 2 conversion percentage was 3.82 percent.,3.82,3.82,0,novelty_decay,week2_conv_pct,B_smart_ai,variant=B_smart_ai
+10,PASS (Exact),B_smart_ai p95 latency was 4520.0 ms.,4520,4520,0,guardrail_summary,p95_latency_ms,B_smart_ai,variant=B_smart_ai
+11,PASS (Exact),Strategy 1 annual API cost was 185803.0 USD.,185803,185803,0,rollout_unit_economics,annual_api_cost_usd,Strategy 1: Global B_smart_ai (100% Traffic),strategy=1. Global B_smart_ai (100% Traffic)
+12,PASS (Exact),Strategy 1 annual incremental net profit was 203248.0 USD.,203248,203248,0,rollout_unit_economics,annual_incremental_net_profit_usd,Strategy 1: Global B_smart_ai (100% Traffic),strategy=1. Global B_smart_ai (100% Traffic)
+13,PASS (Exact),Strategy 4 annual incremental net profit was 267436.0 USD.,267436,267436,0,rollout_unit_economics,annual_incremental_net_profit_usd,"Strategy 4: Hybrid: B on Desktop (40%, post-fix) + C on Mobile (60%)","strategy=4. Hybrid: B on Desktop (40%, post-fix) + C on Mobile (60%)"

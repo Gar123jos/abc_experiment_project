@@ -1,0 +1,10 @@
+variant,device_os,assigned_users,used_assistant_users,added_to_cart_users,converted_users,assistant_adoption_pct,cart_rate_pct,conversion_rate_pct,cart_to_order_pct
+C_budget_ai,iOS,9708,7746.0,1792.0,365.0,79.79,18.46,3.76,20.37
+B_smart_ai,Android,11216,9084.0,2084.0,437.0,80.99,18.58,3.9,20.97
+A_control,iOS,11567,8078.0,1994.0,382.0,69.84,17.24,3.3,19.16
+A_control,Android,11311,7816.0,2045.0,387.0,69.1,18.08,3.42,18.92
+B_smart_ai,Desktop_Web,13951,11369.0,2794.0,869.0,81.49,20.03,6.23,31.1
+C_budget_ai,Desktop_Web,13802,10962.0,2619.0,655.0,79.42,18.98,4.75,25.01
+A_control,Desktop_Web,13823,9608.0,2528.0,578.0,69.51,18.29,4.18,22.86
+C_budget_ai,Android,11166,8862.0,2031.0,423.0,79.37,18.19,3.79,20.83
+B_smart_ai,iOS,8106,6606.0,1479.0,325.0,81.5,18.25,4.01,21.97

@@ -1,0 +1,9 @@
+dimension,segment,comparison,treat_users,ctrl_conv_pct,treat_conv_pct,conv_rel_lift_pct,conv_p_raw,net_profit_diff_usd,net_profit_p_raw,conv_q_bh,conv_sig_bh_05,net_profit_q_bh,net_profit_sig_bh_05
+Device,Desktop_Web,B_smart_ai vs A_control,13951,4.18,6.23,48.97,0,0.5289,0,0,TRUE,0,TRUE
+Device,Desktop_Web,C_budget_ai vs A_control,13802,4.18,4.75,13.49,0.02316,0.1811,0.05313,0.04632,TRUE,0.13779,FALSE
+Device,Android,B_smart_ai vs A_control,11216,3.42,3.9,13.88,0.0577,-0.0138,0.88188,0.07694,FALSE,0.88188,FALSE
+Device,Android,C_budget_ai vs A_control,11166,3.42,3.79,10.72,0.14011,0.0931,0.31013,0.14011,FALSE,0.41351,FALSE
+User Type,new,B_smart_ai vs A_control,11260,3.03,3.77,24.56,0.00206,0.0361,0.67729,0.00549,TRUE,0.77405,FALSE
+User Type,new,C_budget_ai vs A_control,11207,3.03,3.54,16.9,0.03121,0.1579,0.0689,0.04994,TRUE,0.13779,FALSE
+User Type,returning,B_smart_ai vs A_control,13907,4.5,6.33,40.81,0,0.4908,0,0,TRUE,1.00E-05,TRUE
+User Type,returning,C_budget_ai vs A_control,13761,4.5,4.95,10,0.07806,0.1298,0.17925,0.08921,FALSE,0.2868,FALSE

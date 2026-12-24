@@ -1,0 +1,5 @@
+strategy,annual_api_cost_usd,annual_incremental_net_profit_usd,guardrail_risk,recommendation
+1. Global B_smart_ai (100% Traffic),185803,203248,HIGH (Breaches p95 speed & error caps),DO NOT SHIP
+2. Global C_budget_ai (100% Traffic),27939,128318,LOW (Passes all speed & error caps),SAFE BASELINE SHIP (after iOS SRM fix)
+3. Targeted B_smart_ai on Desktop (40%) Only,75487,211557,MEDIUM (Must cap/optimize long queries),PILOT AFTER LONG-QUERY FIX
+"4. Hybrid: B on Desktop (40%, post-fix) + C on Mobile (60%)",92268,267436,MEDIUM (Requires long-query cap on B + iOS SRM fix),HIGHEST UPSIDE ROADMAP

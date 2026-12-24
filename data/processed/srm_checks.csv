@@ -1,0 +1,6 @@
+scope,total_users,A_control_n,B_smart_ai_n,C_budget_ai_n,A_share_pct,B_share_pct,C_share_pct,chi2_stat,p_value,status
+Overall (All Devices),104650,36701,33273,34676,35.07,31.79,33.14,170.284,1.06E-37,FAIL (SRM Detected)
+Desktop_Web,41576,13823,13951,13802,33.25,33.56,33.2,0.939,0.625419115,PASS
+Android,33693,11311,11216,11166,33.57,33.29,33.14,0.966,0.616906368,PASS
+iOS,29381,11567,8106,9708,39.37,27.59,33.04,612.668,9.14E-134,FAIL (SRM Detected)
+SRM-Clean Cohort (Desktop + Android),75269,25134,25167,24968,33.39,33.44,33.17,0.907,0.63549737,PASS

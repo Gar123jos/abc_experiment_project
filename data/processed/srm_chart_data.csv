@@ -1,0 +1,16 @@
+scope,variant,traffic_share_pct,status
+Overall (All Devices),A_control,35.07,FAIL (SRM Detected)
+Desktop_Web,A_control,33.25,PASS
+Android,A_control,33.57,PASS
+iOS,A_control,39.37,FAIL (SRM Detected)
+SRM-Clean Cohort (Desktop + Android),A_control,33.39,PASS
+Overall (All Devices),B_smart_ai,31.79,FAIL (SRM Detected)
+Desktop_Web,B_smart_ai,33.56,PASS
+Android,B_smart_ai,33.29,PASS
+iOS,B_smart_ai,27.59,FAIL (SRM Detected)
+SRM-Clean Cohort (Desktop + Android),B_smart_ai,33.44,PASS
+Overall (All Devices),C_budget_ai,33.14,FAIL (SRM Detected)
+Desktop_Web,C_budget_ai,33.2,PASS
+Android,C_budget_ai,33.14,PASS
+iOS,C_budget_ai,33.04,FAIL (SRM Detected)
+SRM-Clean Cohort (Desktop + Android),C_budget_ai,33.17,PASS
